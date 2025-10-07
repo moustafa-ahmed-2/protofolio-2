@@ -1,0 +1,203 @@
+
+.divider{
+    width: calc(100% + 3rem + 3rem);
+    margin-left: -3rem;
+}
+
+
+.hero{
+    padding-top: 80px;
+    display: flex;
+     justify-content: space-around;
+     flex-grow: 1;
+}
+
+
+.my-img img{
+    width: 68px;
+    height: 68px;
+    padding: 3px;
+    border: 2px solid darkorange;
+    border-radius: 50%;
+   box-shadow: 2px 2px 40px inset gray;
+}
+
+
+
+.my-img img:hover{
+    
+border: 2px solid orange;
+cursor: pointer;
+
+
+}
+.my-img .check{
+    color: var(--blue);
+}
+
+.desc-hero{
+    line-height: 1.5rem;
+}
+
+.icons-hero{
+    display: flex;
+    gap: 30px;
+    
+    
+}
+.icons-hero div{
+    margin-top: 10px;
+    background-color: var(--primary);
+    /* color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+    transition: 0.7s;
+    padding: 1px;
+}
+
+
+
+
+
+
+
+.icons-hero div:hover{
+
+background-color: white;
+color: var(--primary);
+
+}
+
+
+
+
+
+/* Right section */
+
+/* .hero-img {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 350px;
+     translate:100px 100px;
+     object-fit: contain;
+    
+    border-radius: 50%;
+    height: 200px;
+    
+}
+
+
+.hero-img img{
+    width: 100%;
+    
+} */
+
+
+
+
+
+
+
+.hero-img {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 310px;
+  height: 320px; 
+  object-fit: cover; 
+  border-radius: 50%;
+  overflow: hidden; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);  
+  transform: translate(80px, 70px);
+  transition: all 0.3s ease-in-out; 
+  margin: 0 60px;
+ 
+  
+}
+.light .hero-img {
+ border: 2px solid orange;
+}
+
+.hero-img:hover {
+  transform: translate(80px, 70px) scale(1.01); /* تكبير بسيط عند المرور */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+.hero-img img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+margin: auto;
+ width: 100%;
+ cursor: pointer;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*  light  */
+
+.light .icons-hero div{
+background-color: black;
+color: white ;
+
+}
+
+
+.light .icons-hero div:hover{
+
+background-color: white;
+color: black;
+border: 1px solid orangered;
+
+}
+
+
+.light .left-section h1 {
+color: rgba(0, 0, 0);
+font-size: 18px;
+}
+
+
+ .light  .left-section  .desc-hero{
+color: rgba(0, 0, 0, 0.719);
+font-size: 18px;
+
+}
+
+
+
+
+@media (max-width:1000px) {
+  
+
+   .divider{
+    width: calc(100% + 3rem + 3rem);
+    margin-left: -3rem;
+}
+
+.hero-img{
+    display: none;
+}
+
+}
+
+

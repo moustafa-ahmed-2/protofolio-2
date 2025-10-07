@@ -1,0 +1,54 @@
+
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+
+footer ul {
+
+    display: flex;
+
+
+}
+
+footer ul li{
+    padding: 12px;
+}
+
+footer ul li a{
+    color: white;
+    
+}
+
+.light footer ul li a{
+    color: black;
+    
+}
+
+
+
+
+footer ul li a:hover{
+
+    color: var(--blue);
+
+}
+
+
+
+
+
+
+@media (max-width:900px) {
+
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+    
+}

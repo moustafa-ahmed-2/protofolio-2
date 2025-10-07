@@ -1,0 +1,211 @@
+
+
+
+
+
+header ul li{
+    margin: 0 1rem;
+}
+header ul li a{
+    color: white;
+    transition: 0.4s;
+}
+.light header ul li a{
+    color: black;
+    font-size: 18px ;
+    transition: 0.4s;
+}
+
+
+header ul li a:hover{
+    color: var(--blue);
+}
+
+
+header.flex{
+    justify-content: space-between;
+    padding: 4px 14px;
+} 
+
+
+
+
+.show-links{
+    display: none;
+    
+}
+
+
+
+
+
+
+
+/** start fixed */
+
+.fixed{
+    background-color: rgba(40, 40, 48 , 0.91);
+    inset: 0;
+    position: fixed;
+    width: 70%;
+    height: 70%;
+    margin: auto;
+    scale: 1;
+    animation: change 1s ease-in-out;
+    backdrop-filter: blur(4px);
+
+}
+
+
+.fixed  ul {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    padding: 10px 0;
+}
+.fixed ul li{
+    padding: 30px;
+    transition: 0.2s;
+}
+.fixed ul a{
+    color: white;
+}
+.fixed ul li:hover{
+    color: var(--blue);
+    cursor: pointer;
+} 
+ul .close{
+    position: absolute;
+    right: -16px;
+   top: -15px;
+    text-align: right;
+}
+
+ul .close:hover{
+    color: red !important;
+}
+
+.close button{
+    font-size: 30px;
+}
+.close:hover{
+    transform: rotate(180deg);
+}
+
+.mood{
+    background-color: gray;
+    text-align: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid orange;
+
+   
+}
+
+.mood:hover{
+border: 1px solid darkorange;
+
+}
+.mood:active{
+    scale: 0.9;
+}
+
+
+.sun{
+    color: orange;
+    background-color: white;
+    margin: 2px -10px;
+    padding: 17px 20px;
+    border-radius: 50%;    
+    font-size: 22px;
+   
+    
+}
+
+
+
+
+@keyframes change {
+0% {scale: 0;}
+60% {scale: 1.2;}
+100% {scale: 1;}
+}
+
+
+
+.bottom_arrow{
+    position: fixed;
+    background-color: var(--blue);
+    width: 30px;
+    text-align: center;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    height: 30px;
+    right: 5%;
+    bottom: 20%;
+    transition: 1s;
+    
+}
+
+.arrow a{
+  
+    transition: 1s;
+    
+}
+
+.top-arrow{
+    background-color: red;
+        position: fixed;
+    background-color: var(--blue);
+    width: 30px;
+    text-align: center;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    height: 30px;
+    right: 10%;
+    bottom: 12%;
+    transition: 1s;
+   
+}
+.none{
+    display: none;
+}
+
+
+
+/* end fixed */
+
+
+@media  (max-width:700px) {
+    header ul li a  {
+        display: none;
+    }
+ .show-links{
+    display: block;
+    font-size: 32px;
+    cursor: pointer;
+ }
+ .fixed{
+    width: 80%;
+   padding: 2.5rem;
+   margin: 0 33px;
+
+ }
+
+
+
+
+}
+
+
+
+
+

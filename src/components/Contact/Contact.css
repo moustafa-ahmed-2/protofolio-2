@@ -1,0 +1,126 @@
+
+
+
+.contact{
+    padding-top: 60px;
+}
+
+.title-contact{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  
+}
+
+.light .title-contact{
+
+    color: black;
+
+}
+
+form .flex {
+    display: flex;
+    gap: 20px;
+
+}
+input , textarea{
+    background-color: rgba(255, 255, 255, 0.01);
+    color: #fff;
+    font-size: 18px;
+    resize: none;
+    width: 300px;
+    
+   
+}
+
+input:focus ,  textarea:focus {
+    background-color: white;
+    color: black;
+}
+
+
+
+.light input , .light textarea{
+
+    color: black;
+
+
+}
+
+
+
+ form  .submit{
+    background-color: var(--primary);
+    color: white;
+    padding:10px 16px;
+   border-radius: 10px;
+   cursor: pointer;
+   margin-top: 12px;
+transition: 0.7s;
+
+
+}
+
+form  .submit:hover{
+
+  background-color: white  ;
+    color: black
+
+}
+
+
+.light  form  .submit{
+background-color: black;
+color: #fff;
+
+}
+.light  form  .submit:hover{
+background-color: var(--blue);
+color: white;
+
+}
+
+
+
+.done{
+    background-color: red;
+    position: absolute;
+    color: black;
+}
+
+
+
+.img-contact{
+    width: 250px;
+    height: 200px;
+   
+}
+
+
+.text-contact{
+ 
+  margin: 0 -2.5rem;
+}
+
+
+@media (max-width:800px) {
+ 
+    form div{
+       
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+    .submit{
+        text-align: center;
+        width: 100%;
+    }
+  
+    input , textarea{
+        width: 100%;
+    }
+    .img-contact{
+        display: none;
+    }
+    
+}
