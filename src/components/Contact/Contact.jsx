@@ -110,7 +110,7 @@ disabled={state.submitting}
 <div className='animation'>
 <h1> 
   
-  <img className='img-contact'   src='/public/EmailSent.gif'    />
+  <img className='img-contact'   src='/EmailSent.gif'    />
   
     </h1>
 

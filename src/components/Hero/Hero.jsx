@@ -84,7 +84,7 @@ className='title'  > Software Designer , founder <br /> and amateur astraunt
 <div className='right-section'>
  
 <div className='hero-img'>
-  <img src="/public/devAnimation.gif" alt="" />
+  <img src="/devAnimation.gif" alt="" />
 </div>
 
 </div>
